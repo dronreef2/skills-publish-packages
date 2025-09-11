@@ -3,7 +3,12 @@
 <!--
   <<< Author notes: Course header >>>
   Include a 1280×640 image, course title in sentence case, and a concise description in emphasis.
-  In your repository settings: enable template repository, add your 1280×640 social image, auto delete head branches.
+  In ### 📊 **Estatísticas do Projeto:**
+- **Issues Criadas**: 14+ issues para testes
+- **PRs Abertos**: 3+ pull requests
+- **Commits**: 19+ commits com co-autores
+- **Workflows**: 5+ workflows automatizados
+- **Imagem Docker**: Publicada no GHCRepository settings: enable template repository, add your 1280×640 social image, auto delete head branches.
   Add your open source license, GitHub uses the MIT license.
 -->
 
