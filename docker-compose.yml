@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  tic-tac-toe:
+    build: .
+    ports:
+      - "8080:80"
+    environment:
+      - NGINX_PORT=80
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3

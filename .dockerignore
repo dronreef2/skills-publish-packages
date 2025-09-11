@@ -1,0 +1,22 @@
+# Arquivos Git
+.git
+.gitignore
+
+# Documentação
+README.md
+LICENSE
+
+# Configurações GitHub
+.github
+
+# Arquivos temporários
+*.tmp
+*.log
+
+# Node modules (se houver no futuro)
+node_modules
+
+# Docker (exceto arquivos necessários)
+Dockerfile
+.dockerignore
+# nginx.conf é necessário para o build, então não ignorar
