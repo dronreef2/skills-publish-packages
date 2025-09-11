@@ -160,9 +160,9 @@ Este projeto ajudou a conquistar os seguintes achievements do GitHub:
 - **Prolific Author**: Fazer commits frequentes com melhorias
 
 ### 📊 **Estatísticas do Projeto:**
-- **Issues Criadas**: 7+ issues para testes
-- **PRs Abertos**: 2+ pull requests
-- **Commits**: 10+ commits com co-autores
+- **Issues Criadas**: 11+ issues para testes
+- **PRs Abertos**: 3+ pull requests
+- **Commits**: 17+ commits com co-autores
 - **Workflows**: 5+ workflows automatizados
 - **Imagem Docker**: Publicada no GHCR
 
